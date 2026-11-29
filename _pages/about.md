@@ -19,7 +19,7 @@ redirect_from:
 
 # 👋 About Me
 
-Hello! My name is Xuyan Ye. I am a fourth-year undergraduate student majoring in AI at the **Gaoling School of Artificial Intelligence, Renmin University of China**, advised by **[Prof. Yankai Lin](https://linyankai.github.io/)** at **RUCBM**. I will join the **Department of Computer Science and Engineering (CSE), Hong Kong University of Science and Technology (HKUST)** as a Ph.D. student, advised by **[Prof. Song Guo](https://home.cse.ust.hk/~songguo/)**.
+Hello! My name is Xuyan Ye. I am a fourth-year undergraduate student majoring in AI at the **Gaoling School of Artificial Intelligence, Renmin University of China**, advised by **[Prof. Yankai Lin](https://linyankai.github.io/)** at **RUCBM**.
 
 {% comment %}
 I am currently an LLM Research Intern at **Ant International**, working on Agentic RL and LLM Reasoning.
