@@ -87,7 +87,7 @@ Siqi Zhu, **Xuyan Ye<sup>*</sup>**, Hongyu Lu<sup>*</sup>, Weiye Shi, Ge Liu<sup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/DARC.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/DARC.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **DARC: Decoupled Asymmetric Reasoning Curriculum for LLM Evolution**
