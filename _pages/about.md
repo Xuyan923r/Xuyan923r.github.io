@@ -226,6 +226,11 @@ Kunlun Zhu<sup>*</sup>, **Xuyan Ye<sup>*</sup>**, Zhiguang Han<sup>*</sup>, Yuch
 - *2025.04* Renmin University of China Presidential Scholarship.
 
 
+# 🤝 Service
+{: #service}
+
+- Reviewer for the October 2026 cycle of **ACL Rolling Review (ARR)**.
+
 # 🙏 Acknowledgements
 {: #acknowledgements}
 
