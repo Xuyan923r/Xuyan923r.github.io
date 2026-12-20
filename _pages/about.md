@@ -19,9 +19,7 @@ redirect_from:
 
 # 👋 About Me
 
-Hello! My name is Xuyan Ye. I am a fourth-year undergraduate student majoring in AI at the **Gaoling School of Artificial Intelligence, Renmin University of China**, advised by **[Prof. Yankai Lin](https://linyankai.github.io/)** at **RUCBM**.
-
-I am currently an LLM Research Intern at **Ant International**, where I work on Agentic RL and LLM Reasoning under the mentorship of **[Wei Wu](https://sites.google.com/view/wei-wu-homepage/home)**.
+Hello! My name is Xuyan Ye. I am a fourth-year undergraduate student majoring in AI at the **Gaoling School of Artificial Intelligence, Renmin University of China**, advised by **[Prof. Yankai Lin](https://linyankai.github.io/)** at **RUCBM**. I am currently an LLM Research Intern at **Ant International**, where I work on Agentic RL and LLM Reasoning under the mentorship of **[Wei Wu](https://sites.google.com/view/wei-wu-homepage/home)**.
 
 I have also collaborated with **[Prof. Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/)** and **[Prof. Heng Ji](https://blender.cs.illinois.edu/hengji.html)** at **[UIUC](https://illinois.edu/)**. Previously, I spent a wonderful summer at **[BREATHE-AI](https://breathelab.ai/)**, **Nanyang Technological University**, Singapore, conducting research under the guidance of **[Prof. Wei Lu](https://dr.ntu.edu.sg/entities/person/Wei-Lu)**.
 
@@ -36,6 +34,7 @@ I warmly welcome academic discussions and research collaborations of all kinds, 
 
 <div class="news-panel" role="region" aria-label="News" tabindex="0" markdown="1">
 
+- *2026.12*: &nbsp;🎉 **[CoPE](https://arxiv.org/abs/2610.20597)** has been accepted to **ICLR**!
 - *2026.12*: &nbsp;🎉 I am delighted to share that **[DARC](https://arxiv.org/abs/2601.13761)** has been accepted to **AAAI 2027**!
 - *2026.09*: &nbsp;👏 **[The Many Faces of On-Policy Distillation](https://arxiv.org/abs/2605.11182)** has been accepted to **NeurIPS 2026**! Looking forward to meeting you in Sydney!
 - *2026.08*: &nbsp;🎉 **[AgentDebugX](https://arxiv.org/abs/2607.18754)** has been accepted to the **EMNLP 2026 Demo Track**! Huge thanks to all my collaborators for making this possible!
