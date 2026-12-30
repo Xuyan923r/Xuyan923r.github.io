@@ -65,6 +65,13 @@ author:
 include:
   - .htaccess
   - _pages
+  # Keep the desktop's static runtime and navigation data in GitHub Pages builds.
+  - _next
+  - '__next*'
+  - _global-error
+  - _not-found
+  - _buildManifest.js
+  - _ssgManifest.js
   - files
 exclude:
   - docs
@@ -121,6 +128,10 @@ kramdown:
 
 # Defaults
 defaults:
+  - scope:
+      path: "desktop"
+    values:
+      sitemap: false
   # _pages
   - scope:
       path: ""

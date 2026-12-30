@@ -5,7 +5,14 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+    <a class="desktop-portal" href="{{ '/desktop/' | relative_url }}" target="_self"
+       rel="nofollow" aria-label="Open {{ author.name }}’s desktop">
+      <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M16 0C17.4 11.1 20.9 14.6 32 16C20.9 17.4 17.4 20.9 16 32C14.6 20.9 11.1 17.4 0 16C11.1 14.6 14.6 11.1 16 0Z"/>
+        <circle cx="26.2" cy="5.8" r="3.3"/>
+      </svg>
+    </a>
   </div>
 
   <div class="author__content">

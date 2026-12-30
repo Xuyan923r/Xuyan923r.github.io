@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="sky" x1="0%" y1="28%" x2="89%" y2="90%">
+  <stop stop-color="#59bdfa"/><stop offset=".33" stop-color="#a3dafc"/><stop offset=".56" stop-color="#e3dbff"/><stop offset=".8" stop-color="#ffc3c7"/><stop offset="1" stop-color="#fab2cf"/>
+ </linearGradient>
+ <radialGradient id="sun" cx="84%" cy="23%" r="66%">
+  <stop stop-color="#ffeed9"/><stop offset=".38" stop-color="#ffdfd8" stop-opacity=".92"/><stop offset=".7" stop-color="#fbdbfa" stop-opacity=".25"/><stop offset="1" stop-color="#fbdbfa" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="mist" cx="38%" cy="74%" r="72%">
+  <stop stop-color="#b5e5fb"/><stop offset=".68" stop-color="#6fe9fe" stop-opacity=".32"/><stop offset="1" stop-color="#98cdff" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="dusk" x1="78%" x2="86%" y1="0%" y2="72%">
+  <stop stop-color="#ffd0b4"/><stop offset=".26" stop-color="#fba097"/><stop offset=".47" stop-color="#fa7590"/><stop offset=".76" stop-color="#de60af"/><stop offset="1" stop-color="#8c40b3"/>
+ </linearGradient>
+ <linearGradient id="veil" x1="95%" y1="0%" x2="70%" y2="75%">
+  <stop stop-color="#ffc7ad"/><stop offset=".4" stop-color="#ffa7ba"/><stop offset=".75" stop-color="#b79df8"/><stop offset="1" stop-color="#6663e3"/>
+ </linearGradient>
+ <linearGradient id="tide" x1="21%" y1="0%" x2="52%" y2="88%">
+  <stop stop-color="#95eaff"/><stop offset=".22" stop-color="#3ebafd"/><stop offset=".55" stop-color="#2884f5"/><stop offset=".74" stop-color="#2551c9"/><stop offset=".92" stop-color="#3431b7"/><stop offset="1" stop-color="#282184"/>
+ </linearGradient>
+ <linearGradient id="pool" x1="0%" x2="80%" y1="45%" y2="68%">
+  <stop stop-color="#2d91ff"/><stop offset=".27" stop-color="#1457e5"/><stop offset=".6" stop-color="#222ddd"/><stop offset="1" stop-color="#4144b9"/>
+ </linearGradient>
+ <linearGradient id="surface" x1="15%" y1="0%" x2="40%" y2="86%">
+  <stop stop-color="#95fcff"/><stop offset=".3" stop-color="#2896ff"/><stop offset=".6" stop-color="#0063f5"/><stop offset="1" stop-color="#1c28bb"/>
+ </linearGradient>
+ <linearGradient id="crest" x1="80%" y1="8%" x2="96%" y2="97%">
+  <stop stop-color="#dcacfe"/><stop offset=".32" stop-color="#a18dfd"/><stop offset=".72" stop-color="#5169f5"/><stop offset="1" stop-color="#3434c5"/>
+ </linearGradient>
+ <linearGradient id="edge" x1="83%" y1="20%" x2="99%" y2="80%">
+  <stop stop-color="#dfa9ff"/><stop offset=".42" stop-color="#a481f8"/><stop offset=".86" stop-color="#5550e1"/><stop offset="1" stop-color="#4538c8"/>
+ </linearGradient>
+ <linearGradient id="deep" x1="0%" y1="65%" x2="94%" y2="45%">
+  <stop stop-color="#062c9b"/><stop offset=".31" stop-color="#2028a5"/><stop offset=".58" stop-color="#333adc"/><stop offset=".92" stop-color="#3858ed"/><stop offset="1" stop-color="#566dfc"/>
+ </linearGradient>
+ <filter id="blur" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+ <filter id="glow" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="94"/></filter>
+ <path id="east" d="M482 987C1213 989 1355 411 1589 279 1761 182 1851 180 2020 -49V1350H482Z"/>
+ <path id="west" d="M-81 13C97 280 252 315 502 524 775 752 953 1156 1840 1208L-81 1300Z"/>
+ <path id="sea" d="M-88 516C242 477 540 610 839 909 1060 1129 1270 1099 1533 996 1710 927 1890 981 2024 1048V1270H-88Z"/>
+ <path id="wave" d="M-50 1255C267 1181 502 1202 947 935 1218 772 1383 670 1612 600 1810 539 1912 454 1980 405V1300H-50Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H1920V1200H0Z"/>
+<path fill="url(#sun)" d="M0 0H1920V1200H0Z"/>
+<path fill="url(#mist)" d="M0 0H1920V1200H0Z"/>
+<use href="#east" fill="#fea8ba" filter="url(#blur)" opacity=".58"/>
+<use href="#east" fill="url(#dusk)" stroke="#ffeee5" stroke-opacity=".6" stroke-width="2"/>
+<path fill="url(#veil)" d="M550 1005C1247 787 1108 528 1660 361 1835 308 1913 186 1985 123V1210H550Z"/>
+<use href="#west" fill="#269ff9" opacity=".36" filter="url(#blur)"/>
+<use href="#west" fill="url(#tide)" stroke="#c3feff" stroke-opacity=".55" stroke-width="2"/>
+<path fill="#73ceff" opacity=".6" filter="url(#blur)" d="M-88 58C182 386 445 391 688 814 455 522 121 513-88 211Z"/>
+<path fill="url(#surface)" d="M-75 211C185 544 573 471 842 917 889 994 1066 1121 1408 1230H-75Z"/>
+<use href="#sea" fill="#0035d4" opacity=".5" filter="url(#blur)"/>
+<use href="#sea" fill="url(#pool)" stroke="#36bbff" stroke-width="2"/>
+<path fill="#0f1d9a" opacity=".51" filter="url(#blur)" d="M-120 519C369 885 631 650 1025 1220H-120Z"/>
+<use href="#wave" fill="#2720b2" filter="url(#blur)" opacity=".68"/>
+<use href="#wave" fill="url(#crest)" stroke="#eedbff" stroke-opacity=".7" stroke-width="1.4"/>
+<path fill="url(#edge)" d="M481 1320C945 1026 1201 694 1699 654 1859 641 1993 528 2014 518V1300Z"/>
+<path fill="#2426b7" opacity=".76" filter="url(#blur)" d="M630 1249C944 1173 1482 763 2017 779V1299Z"/>
+<path fill="url(#deep)" d="M-36 923C397 960 500 1275 1097 1050 1433 923 1576 715 1992 797V1300H-36Z"/>
+<path fill="#121795" opacity=".53" filter="url(#blur)" d="M0 976C702 1421 1184 1184 1950 814V1400H0Z"/>
+<g filter="url(#glow)">
+  <ellipse cx="1340" cy="160" rx="497" ry="103" fill="#fff4d2" opacity=".58"/>
+  <path d="M-47 11C442 550 563 223 1034 903C697 752 251 405-47 401Z" fill="#bdffff" opacity=".6"/>
+  <path d="M-127 148C455 650 592 387 800 1025C641 669 247 628 -89 583Z" fill="#3b9bff" opacity=".98"/>
+  <path d="M1788 542C1491 668 1341 768 1097 873C1307 726 1338 593 1551 548C1827 489 1912 439 1965 360Z" fill="#ffe0fb" opacity=".85"/>
+  <path d="M380 1270C1067 1081 1082 758 1709 671C1349 762 1109 1099 681 1236Z" fill="#a9ecff" opacity=".7"/>
+  <path d="M1257 1147C1465 986 1750 717 2131 773V878L1196 1245Z" fill="#6faaff" opacity=".77"/>
+  <path d="M1412 1215C1788 1120 1910 1009 1998 899V1414H1236Z" fill="#19165c" opacity=".88"/>
+</g>
+</svg>

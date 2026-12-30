@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[7227],{87227:(e,l,s)=>{s.r(l),s.d(l,{default:()=>c});var t=s(2290),a=s(96088),r=s(58124);let c=({trigger:e,tooltip:l,placement:s})=>(0,t.jsx)(a.HoverCard,{trigger:e,placement:s,offsetDistance:"4",children:(0,t.jsx)(r.Tooltip,{label:l})})}}]);
