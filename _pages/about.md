@@ -34,7 +34,7 @@ I warmly welcome academic discussions and research collaborations of all kinds, 
 
 <div class="news-panel" role="region" aria-label="News" tabindex="0" markdown="1">
 
-- *2026.12*: &nbsp;🎉 **[CoPE](https://arxiv.org/abs/2610.20597)** has been accepted to **ICLR**! Congratulations to [Haofei](https://haofeiyu.me/) and all our co-authors!
+- *2026.12*: &nbsp;🎉 **[CoPE](https://arxiv.org/abs/2610.20597)** has been accepted to **ICLR 2027**! Congratulations to [Haofei](https://haofeiyu.me/) and all our co-authors!
 - *2026.12*: &nbsp;🎉 I am delighted to share that **[DARC](https://arxiv.org/abs/2601.13761)** has been accepted to **AAAI 2027**!
 - *2026.09*: &nbsp;👏 **[The Many Faces of On-Policy Distillation](https://arxiv.org/abs/2605.11182)** has been accepted to **NeurIPS 2026**! Looking forward to meeting you in Sydney!
 - *2026.08*: &nbsp;🎉 **[AgentDebugX](https://arxiv.org/abs/2607.18754)** has been accepted to the **EMNLP 2026 Demo Track**! Huge thanks to all my collaborators for making this possible!
@@ -130,7 +130,7 @@ Shengda Fan<sup>*</sup>, **Xuyan Ye<sup>*</sup>**, Yupeng Huo, Zhiyuan Chen, Yij
 
 <div id="panel-supervision" class="publication-panel" data-category="supervision">
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/CoPE.png' alt="CoPE joint training of acting and forecasting" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/CoPE.png' alt="CoPE joint training of acting and forecasting" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Co-Evolving Acting and Forecasting for Language Agents**
